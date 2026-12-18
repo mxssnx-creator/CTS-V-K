@@ -35,3 +35,4 @@ Resolved production mode issues causing low database counts and activity. Predef
 | Date | Changes |
 |------|---------|
 | Today | Loaded Tmp3 project from GitHub; Fixed Real stage count bug; Updated fallback to read strategy count keys unconditionally; Fixed production low-activity issue by enabling engine start for predefined connections without credentials; Removed NODE_ENV check from pre-startup; Extended hasConnectionCredentials for field variants; Aligned resume() eligibility with startMissingEngines; Fixed expandAxisSets Cartesian direction fan-out and pause axis |
+- 2026-12-18 · Offline multi-timeframe research suite and cost checks in shared/cts-trend-breakout/ADAPTIVE.md. Trading defaults unchanged.
